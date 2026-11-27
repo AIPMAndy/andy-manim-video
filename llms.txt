@@ -1,0 +1,49 @@
+# Andy Manim Video
+
+> 🎬 Code animations 10x faster than After Effects | Complete 3Blue1Brown-style video production toolchain | 代码动画比 AE 快 10 倍
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/andy-manim-video
+- 在线地址：https://github.com/AIPMAndy/andy-manim-video
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-25
+
+## 这是什么
+
+一个强大的 CLI 工具，用于快速生成数学/技术教育视频。通过代码而非鼠标创建专业级动画，实现 10 倍迭代效率提升。
+!Demohttps://via.placeholder.com/800x400/171717/00FFFF?text=Andy+Manim+Video+Demo
+
+## 内容目录
+
+- 特性
+- 快速开始
+- 使用指南
+- 配色方案
+- 场景模板库
+- 完整案例
+- 高级用法
+- 性能对比
+- 学习资源
+- 故障排除
+- 贡献
+- 许可证
+- 致谢
+- 联系方式
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：Andy Manim Video
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-25
+- 仓库：https://github.com/AIPMAndy/andy-manim-video
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/andy-manim-video/blob/main/llms.txt)
